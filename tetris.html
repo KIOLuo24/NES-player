@@ -27,7 +27,7 @@
             border-radius: 8px;
             padding: 10px;
             box-shadow: 0 0 20px rgba(0,0,0,0.5);
-            width: 80%; /* 设置为视口宽度的50% */
+            width: min(95vw, calc(90vh * 8 / 7)); /* 同时依据视口宽高取小，保持 8:7 比例自适应缩放 */
         }
 
         #nesCanvas {
